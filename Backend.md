@@ -1,11 +1,11 @@
 ```mermaid
 classDiagram
 class Player {
-  +String name
+  +string name
   +string ID
   +int kills
   +int rank
   +bool alive
-  -String targetID
+  -string targetID
 }
 ```
