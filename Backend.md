@@ -2,7 +2,10 @@
 classDiagram
 class Player {
   +string name
+  +string ID
   +int kills
-  +int getRank()
+  +int rank
+  +bool alive
+  -string targetID
 }
 ```
