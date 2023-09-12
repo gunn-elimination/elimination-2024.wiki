@@ -1,5 +1,7 @@
 # Supabase Configuration
 
+How we configured Supabase (because it can be hard to remember all of this)
+
 ## Allowing only PAUSD users
 
 Create a Postgres trigger before a row on auth.user is created to check its email. If it ends with ```pausd.us``, then we continue. Otherwise, it fails.
