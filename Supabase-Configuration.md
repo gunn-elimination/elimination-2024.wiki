@@ -1,6 +1,6 @@
 # Supabase Configuration
 
-## Preventing users without "@pausd.us" emails
+## Allowing only PAUSD users
 
 Create a Postgres trigger before an auth user is created to check the email. If it ends with ```pausd.us``, then we continue. Otherwise, it fails.
 
